@@ -1,0 +1,7 @@
+groq
+streamlit
+requests
+authlib
+langchain
+langchain-core
+langchain-groq
